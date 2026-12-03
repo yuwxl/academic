@@ -81,12 +81,12 @@ analytics:
 # Site Author
 author:
   name             : "Mohan Yu"
-  avatar           : "lucky2.jpg"
+  avatar           : "lucky.jpg"
   bio              : "I am currently seeking Ph.D. opportunities."
   location         : "Shenzhen, China"
   employer         :
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : #"https://scholar.google.com.hk/citations?user=Cu431uMAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=ZyYGFdwAAAAJ&hl=en"
   email            : yumohan01 At gmail.com
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
